@@ -1,0 +1,13 @@
+# harborwright local ignores (fa54da)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.ruff_cache/
+.coverage
+*.log
+.mypy_cache/
